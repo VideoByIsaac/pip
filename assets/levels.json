@@ -1,0 +1,2741 @@
+{
+ "_coords": "Game coords in metres. x runs east, z runs south (toward the camera), y is up. The room's inside NW corner is (0,0). rot is degrees about +y; rot 0 means the front faces +z (south).",
+ "levels": [
+  {
+   "id": "level1",
+   "name": "The Living Room",
+   "mood": "Morning light",
+   "intro": "Sunday morning. Nobody else is up yet. Clean the floor before the family wakes.",
+   "size": [
+    6.0,
+    5.0
+   ],
+   "wallHeight": 2.7,
+   "palette": {
+    "wall": [
+     0.56,
+     0.64,
+     0.55
+    ],
+    "trim": [
+     0.93,
+     0.92,
+     0.88
+    ],
+    "floor": "oak",
+    "base": [
+     0.2,
+     0.17,
+     0.15
+    ]
+   },
+   "windows": [
+    {
+     "wall": "north",
+     "pos": 1.5,
+     "w": 1.2,
+     "sill": 0.75,
+     "h": 1.35
+    },
+    {
+     "wall": "north",
+     "pos": 4.5,
+     "w": 1.2,
+     "sill": 0.75,
+     "h": 1.35
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "south",
+     "pos": 3.0,
+     "w": 2.4,
+     "sill": 0.7,
+     "h": 1.5
+    },
+    {
+     "wall": "east",
+     "pos": 2.5,
+     "w": 1.6,
+     "sill": 0.7,
+     "h": 1.5
+    }
+   ],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 2.0,
+     "z": 2.75,
+     "w": 2.2,
+     "d": 2.8,
+     "shape": "rect",
+     "color": [
+      0.66,
+      0.3,
+      0.2
+     ],
+     "accent": [
+      0.93,
+      0.83,
+      0.66
+     ],
+     "pattern": "border"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "plant",
+     "x": 0.42,
+     "z": 0.42,
+     "r": 0.22,
+     "h": 1.25,
+     "pot": [
+      0.86,
+      0.8,
+      0.72
+     ]
+    },
+    {
+     "type": "armchair",
+     "x": 1.5,
+     "z": 0.78,
+     "rot": 0,
+     "color": [
+      0.83,
+      0.58,
+      0.16
+     ]
+    },
+    {
+     "type": "bookshelf",
+     "x": 3.0,
+     "z": 0.19,
+     "rot": 0,
+     "w": 1.1,
+     "d": 0.36,
+     "h": 1.95,
+     "color": [
+      0.93,
+      0.91,
+      0.86
+     ]
+    },
+    {
+     "type": "side_table",
+     "x": 0.42,
+     "z": 1.25,
+     "r": 0.22,
+     "h": 0.55,
+     "lamp": false,
+     "vase": true
+    },
+    {
+     "type": "sofa",
+     "x": 0.47,
+     "z": 2.75,
+     "rot": 90,
+     "w": 2.2,
+     "d": 0.92,
+     "color": [
+      0.36,
+      0.45,
+      0.58
+     ]
+    },
+    {
+     "type": "coffee_table",
+     "x": 1.95,
+     "z": 2.75,
+     "rot": 90,
+     "w": 1.1,
+     "d": 0.6,
+     "h": 0.42,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "floor_lamp",
+     "x": 0.4,
+     "z": 4.25,
+     "h": 1.6,
+     "on": false,
+     "shade": [
+      0.95,
+      0.92,
+      0.85
+     ]
+    },
+    {
+     "type": "ottoman",
+     "x": 3.7,
+     "z": 3.3,
+     "r": 0.3,
+     "h": 0.4,
+     "color": [
+      0.83,
+      0.58,
+      0.16
+     ]
+    },
+    {
+     "type": "plant",
+     "x": 5.6,
+     "z": 0.42,
+     "r": 0.2,
+     "h": 1.6,
+     "pot": [
+      0.25,
+      0.27,
+      0.29
+     ],
+     "kind": "tall"
+    },
+    {
+     "type": "basket",
+     "x": 5.3,
+     "z": 4.3,
+     "r": 0.24,
+     "h": 0.36,
+     "color": [
+      0.72,
+      0.58,
+      0.38
+     ]
+    }
+   ],
+   "decor": [
+    {
+     "type": "frame",
+     "wall": "west",
+     "pos": 2.75,
+     "y": 1.55,
+     "w": 1.1,
+     "h": 0.75,
+     "colors": [
+      [
+       0.85,
+       0.55,
+       0.35
+      ],
+      [
+       0.35,
+       0.5,
+       0.55
+      ],
+      [
+       0.95,
+       0.85,
+       0.6
+      ]
+     ]
+    },
+    {
+     "type": "frame",
+     "wall": "north",
+     "pos": 3.0,
+     "y": 2.3,
+     "w": 0.5,
+     "h": 0.4,
+     "colors": [
+      [
+       0.3,
+       0.4,
+       0.3
+      ],
+      [
+       0.9,
+       0.8,
+       0.6
+      ],
+      [
+       0.7,
+       0.3,
+       0.25
+      ]
+     ]
+    },
+    {
+     "type": "shelf",
+     "wall": "west",
+     "pos": 0.75,
+     "y": 1.5,
+     "w": 0.7
+    }
+   ],
+   "dock": {
+    "x": 4.5,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 4.5,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      -0.38,
+      -0.56,
+      0.74
+     ],
+     "color": [
+      1.0,
+      0.82,
+      0.62
+     ],
+     "strength": 5.0
+    },
+    "sky": {
+     "color": [
+      0.62,
+      0.74,
+      0.95
+     ],
+     "strength": 1.2
+    },
+    "lamps": [],
+    "outside": [
+     1.7,
+     1.75,
+     1.8
+    ],
+    "bg": [
+     "#e9dfcf",
+     "#b9a993"
+    ],
+    "exposure": 0.7,
+    "gameExposure": 0.92,
+    "rig": {
+     "key": [
+      1.0,
+      0.88,
+      0.74
+     ],
+     "hemiSky": [
+      0.82,
+      0.88,
+      1.0
+     ],
+     "hemiGround": [
+      0.6,
+      0.48,
+      0.36
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 14
+    }
+   },
+   "battery": {
+    "drain": 0.45,
+    "turbo": 1.5
+   },
+   "par": [
+    70,
+    100,
+    150
+   ]
+  },
+  {
+   "id": "level2",
+   "name": "The Kitchen",
+   "mood": "Bright midday",
+   "intro": "Mochi the cat is in a mood. She sheds when startled and keeps swatting cereal off the counter.",
+   "size": [
+    6.5,
+    5.0
+   ],
+   "wallHeight": 2.7,
+   "palette": {
+    "wall": [
+     0.95,
+     0.92,
+     0.86
+    ],
+    "trim": [
+     0.98,
+     0.97,
+     0.94
+    ],
+    "floor": "tile",
+    "base": [
+     0.2,
+     0.17,
+     0.15
+    ]
+   },
+   "windows": [
+    {
+     "wall": "north",
+     "pos": 2.95,
+     "w": 1.5,
+     "sill": 1.08,
+     "h": 1.15
+    },
+    {
+     "wall": "west",
+     "pos": 2.6,
+     "w": 1.3,
+     "sill": 0.85,
+     "h": 1.3
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "south",
+     "pos": 3.2,
+     "w": 2.4,
+     "sill": 0.8,
+     "h": 1.4
+    },
+    {
+     "wall": "east",
+     "pos": 2.5,
+     "w": 1.6,
+     "sill": 0.8,
+     "h": 1.4
+    }
+   ],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 2.95,
+     "z": 1.05,
+     "w": 2.0,
+     "d": 0.62,
+     "shape": "rect",
+     "color": [
+      0.3,
+      0.42,
+      0.55
+     ],
+     "accent": [
+      0.92,
+      0.88,
+      0.8
+     ],
+     "pattern": "stripes"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "fridge",
+     "x": 0.42,
+     "z": 0.37,
+     "rot": 0,
+     "w": 0.8,
+     "d": 0.72,
+     "h": 1.95,
+     "color": [
+      0.7,
+      0.86,
+      0.8
+     ]
+    },
+    {
+     "type": "counter",
+     "x": 2.95,
+     "z": 0.32,
+     "rot": 0,
+     "w": 4.2,
+     "d": 0.63,
+     "h": 0.92,
+     "sink": 2.95,
+     "hob": 4.4,
+     "color": [
+      0.55,
+      0.7,
+      0.78
+     ],
+     "top": [
+      0.78,
+      0.62,
+      0.42
+     ]
+    },
+    {
+     "type": "upper_cabinet",
+     "x": 1.53,
+     "z": 0.18,
+     "w": 1.35,
+     "d": 0.35,
+     "y0": 1.5,
+     "h": 0.72,
+     "color": [
+      0.55,
+      0.7,
+      0.78
+     ]
+    },
+    {
+     "type": "upper_cabinet",
+     "x": 4.43,
+     "z": 0.18,
+     "w": 1.25,
+     "d": 0.35,
+     "y0": 1.5,
+     "h": 0.72,
+     "color": [
+      0.55,
+      0.7,
+      0.78
+     ]
+    },
+    {
+     "type": "island",
+     "x": 3.0,
+     "z": 2.4,
+     "rot": 0,
+     "w": 2.0,
+     "d": 0.95,
+     "h": 0.92,
+     "color": [
+      0.93,
+      0.91,
+      0.86
+     ],
+     "top": [
+      0.78,
+      0.62,
+      0.42
+     ]
+    },
+    {
+     "type": "stool",
+     "x": 2.45,
+     "z": 3.2,
+     "r": 0.18,
+     "h": 0.66,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "stool",
+     "x": 3.55,
+     "z": 3.2,
+     "r": 0.18,
+     "h": 0.66,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "round_table",
+     "x": 5.25,
+     "z": 3.55,
+     "r": 0.55,
+     "h": 0.75,
+     "color": [
+      0.93,
+      0.91,
+      0.86
+     ]
+    },
+    {
+     "type": "chair",
+     "x": 5.25,
+     "z": 4.42,
+     "rot": 180,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "chair",
+     "x": 4.38,
+     "z": 3.55,
+     "rot": 90,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "chair",
+     "x": 6.12,
+     "z": 3.55,
+     "rot": 270,
+     "color": [
+      0.55,
+      0.36,
+      0.22
+     ]
+    },
+    {
+     "type": "pet_bed",
+     "x": 0.6,
+     "z": 4.35,
+     "r": 0.34,
+     "color": [
+      0.8,
+      0.35,
+      0.3
+     ]
+    },
+    {
+     "type": "plant",
+     "x": 0.36,
+     "z": 1.2,
+     "r": 0.19,
+     "h": 1.4,
+     "pot": [
+      0.86,
+      0.8,
+      0.72
+     ],
+     "kind": "tall"
+    },
+    {
+     "type": "bin",
+     "x": 5.42,
+     "z": 0.3,
+     "r": 0.17,
+     "h": 0.5
+    }
+   ],
+   "decor": [
+    {
+     "type": "frame",
+     "wall": "west",
+     "pos": 4.2,
+     "y": 1.5,
+     "w": 0.6,
+     "h": 0.8,
+     "colors": [
+      [
+       0.9,
+       0.6,
+       0.3
+      ],
+      [
+       0.95,
+       0.9,
+       0.8
+      ],
+      [
+       0.4,
+       0.55,
+       0.45
+      ]
+     ]
+    },
+    {
+     "type": "clock",
+     "wall": "west",
+     "pos": 1.0,
+     "y": 2.0,
+     "r": 0.18
+    }
+   ],
+   "dock": {
+    "x": 6.05,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 6.05,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.8,
+      -0.55,
+      0.22
+     ],
+     "color": [
+      1.0,
+      0.9,
+      0.76
+     ],
+     "strength": 7.0
+    },
+    "sky": {
+     "color": [
+      0.66,
+      0.78,
+      1.0
+     ],
+     "strength": 1.3
+    },
+    "lamps": [],
+    "outside": [
+     1.8,
+     1.85,
+     1.9
+    ],
+    "bg": [
+     "#e8e4da",
+     "#b4b9ae"
+    ],
+    "exposure": 0.5,
+    "gameExposure": 0.95,
+    "rig": {
+     "key": [
+      1.0,
+      0.95,
+      0.88
+     ],
+     "hemiSky": [
+      0.85,
+      0.9,
+      1.0
+     ],
+     "hemiGround": [
+      0.62,
+      0.55,
+      0.45
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 6,
+     "cereal": 14
+    },
+    "pet": "cat",
+    "spills": [
+     {
+      "x": 2.2,
+      "z": 0.66,
+      "dir": [
+       0,
+       1
+      ]
+     },
+     {
+      "x": 4.0,
+      "z": 0.66,
+      "dir": [
+       0,
+       1
+      ]
+     },
+     {
+      "x": 2.4,
+      "z": 2.9,
+      "dir": [
+       0,
+       1
+      ]
+     },
+     {
+      "x": 3.6,
+      "z": 1.9,
+      "dir": [
+       0,
+       -1
+      ]
+     }
+    ]
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    100,
+    140,
+    200
+   ]
+  },
+  {
+   "id": "level3",
+   "name": "The Den",
+   "mood": "Rainy evening",
+   "intro": "It's pouring, and Rover keeps running in from the garden. Muddy paws take a few passes. Hold Space for turbo suction.",
+   "size": [
+    6.5,
+    5.5
+   ],
+   "wallHeight": 2.7,
+   "palette": {
+    "wall": [
+     0.2,
+     0.33,
+     0.33
+    ],
+    "trim": [
+     0.9,
+     0.88,
+     0.82
+    ],
+    "floor": "walnut",
+    "base": [
+     0.12,
+     0.1,
+     0.09
+    ]
+   },
+   "windows": [
+    {
+     "wall": "north",
+     "pos": 1.9,
+     "w": 1.4,
+     "sill": 0.8,
+     "h": 1.3
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "south",
+     "pos": 3.2,
+     "w": 2.0,
+     "sill": 0.8,
+     "h": 1.4
+    }
+   ],
+   "doors": [
+    {
+     "wall": "north",
+     "pos": 5.6,
+     "w": 0.95,
+     "h": 2.15
+    }
+   ],
+   "rugs": [
+    {
+     "x": 2.35,
+     "z": 2.75,
+     "w": 2.7,
+     "d": 2.4,
+     "shape": "round",
+     "color": [
+      0.6,
+      0.26,
+      0.16
+     ],
+     "accent": [
+      0.9,
+      0.72,
+      0.45
+     ],
+     "pattern": "rings"
+    },
+    {
+     "x": 5.6,
+     "z": 0.5,
+     "w": 1.0,
+     "d": 0.6,
+     "shape": "rect",
+     "color": [
+      0.55,
+      0.42,
+      0.26
+     ],
+     "accent": [
+      0.35,
+      0.26,
+      0.15
+     ],
+     "pattern": "coir"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "fireplace",
+     "x": 0.25,
+     "z": 2.75,
+     "rot": 90,
+     "w": 1.6,
+     "d": 0.5,
+     "h": 1.2
+    },
+    {
+     "type": "sofa",
+     "x": 3.3,
+     "z": 0.5,
+     "rot": 0,
+     "w": 2.3,
+     "d": 0.95,
+     "color": [
+      0.45,
+      0.25,
+      0.16
+     ]
+    },
+    {
+     "type": "coffee_table",
+     "x": 2.4,
+     "z": 2.75,
+     "rot": 0,
+     "w": 0.95,
+     "d": 0.6,
+     "h": 0.4,
+     "color": [
+      0.3,
+      0.2,
+      0.13
+     ]
+    },
+    {
+     "type": "armchair",
+     "x": 3.95,
+     "z": 2.75,
+     "rot": 270,
+     "color": [
+      0.75,
+      0.62,
+      0.42
+     ]
+    },
+    {
+     "type": "floor_lamp",
+     "x": 0.45,
+     "z": 0.42,
+     "h": 1.65,
+     "on": true,
+     "shade": [
+      0.96,
+      0.86,
+      0.66
+     ]
+    },
+    {
+     "type": "bookshelf",
+     "x": 0.19,
+     "z": 1.2,
+     "rot": 90,
+     "w": 1.0,
+     "d": 0.36,
+     "h": 2.0,
+     "color": [
+      0.24,
+      0.17,
+      0.12
+     ]
+    },
+    {
+     "type": "side_table",
+     "x": 0.42,
+     "z": 4.05,
+     "r": 0.22,
+     "h": 0.58,
+     "lamp": true,
+     "vase": false
+    },
+    {
+     "type": "pet_bed",
+     "x": 5.5,
+     "z": 4.65,
+     "r": 0.45,
+     "color": [
+      0.32,
+      0.38,
+      0.52
+     ]
+    },
+    {
+     "type": "plant",
+     "x": 4.85,
+     "z": 0.36,
+     "r": 0.2,
+     "h": 1.3,
+     "pot": [
+      0.78,
+      0.7,
+      0.6
+     ]
+    },
+    {
+     "type": "boots",
+     "x": 6.27,
+     "z": 0.32,
+     "rot": 0
+    }
+   ],
+   "decor": [
+    {
+     "type": "frame",
+     "wall": "north",
+     "pos": 3.3,
+     "y": 1.6,
+     "w": 1.2,
+     "h": 0.6,
+     "colors": [
+      [
+       0.85,
+       0.7,
+       0.45
+      ],
+      [
+       0.25,
+       0.35,
+       0.3
+      ],
+      [
+       0.7,
+       0.4,
+       0.25
+      ]
+     ]
+    },
+    {
+     "type": "mirror",
+     "wall": "west",
+     "pos": 2.75,
+     "y": 1.85,
+     "w": 0.9,
+     "h": 0.6
+    }
+   ],
+   "dock": {
+    "x": 0.09,
+    "z": 4.75,
+    "rot": 90
+   },
+   "start": {
+    "x": 0.62,
+    "z": 4.75,
+    "rot": 90
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.15,
+      -0.6,
+      0.78
+     ],
+     "color": [
+      0.55,
+      0.65,
+      1.0
+     ],
+     "strength": 0.35
+    },
+    "sky": {
+     "color": [
+      0.1,
+      0.14,
+      0.26
+     ],
+     "strength": 0.6
+    },
+    "lamps": [],
+    "outside": [
+     0.05,
+     0.08,
+     0.17
+    ],
+    "bg": [
+     "#2b2a33",
+     "#14131a"
+    ],
+    "exposure": 0.9,
+    "gameExposure": 0.72,
+    "rig": {
+     "key": [
+      1.0,
+      0.7,
+      0.45
+     ],
+     "hemiSky": [
+      0.6,
+      0.65,
+      0.9
+     ],
+     "hemiGround": [
+      0.55,
+      0.35,
+      0.2
+     ]
+    },
+    "fill": [
+     {
+      "x": 3.4,
+      "z": 3.4,
+      "size": 2.6,
+      "power": 70,
+      "color": [
+       1.0,
+       0.78,
+       0.55
+      ]
+     }
+    ]
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 8,
+     "leaf": 6
+    },
+    "pet": "dog",
+    "door": {
+     "x": 5.6,
+     "z": 0.0
+    }
+   },
+   "battery": {
+    "drain": 0.55,
+    "turbo": 1.7
+   },
+   "par": [
+    130,
+    180,
+    250
+   ]
+  },
+  {
+   "id": "bathroom",
+   "name": "The Bathroom",
+   "mood": "Fresh morning",
+   "intro": "Bath-time splashes, a runaway loo roll and tufts of fur everywhere: time for a scrub, Pip!",
+   "size": [
+    4.8,
+    4.2
+   ],
+   "wallHeight": 2.6,
+   "palette": {
+    "wall": [
+     0.47,
+     0.57,
+     0.49
+    ],
+    "trim": [
+     0.94,
+     0.94,
+     0.92
+    ],
+    "floor": "bathtile",
+    "base": [
+     0.2,
+     0.19,
+     0.18
+    ]
+   },
+   "windows": [
+    {
+     "wall": "north",
+     "pos": 1.0,
+     "w": 0.9,
+     "sill": 1.3,
+     "h": 0.9
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "east",
+     "pos": 2.3,
+     "w": 1.5,
+     "sill": 0.9,
+     "h": 1.3
+    }
+   ],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 0.83,
+     "z": 2.6,
+     "w": 0.55,
+     "d": 0.85,
+     "shape": "rect",
+     "color": [
+      0.74,
+      0.4,
+      0.31
+     ],
+     "accent": [
+      0.93,
+      0.84,
+      0.72
+     ],
+     "pattern": "bathmat"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "bathtub",
+     "x": 1.0,
+     "z": 0.375,
+     "rot": 0,
+     "w": 1.7,
+     "d": 0.75,
+     "h": 0.58,
+     "ledge": 0.15
+    },
+    {
+     "type": "toilet",
+     "x": 2.85,
+     "z": 0.325,
+     "rot": 0,
+     "w": 0.4,
+     "d": 0.65
+    },
+    {
+     "type": "vanity",
+     "x": 0.25,
+     "z": 2.6,
+     "rot": 90,
+     "w": 0.9,
+     "d": 0.5,
+     "h": 0.86
+    },
+    {
+     "type": "hamper",
+     "x": 0.24,
+     "z": 3.95,
+     "r": 0.2,
+     "h": 0.56
+    },
+    {
+     "type": "bath_scale",
+     "x": 4.05,
+     "z": 2.9,
+     "r": 0.2
+    },
+    {
+     "type": "plant",
+     "x": 4.6,
+     "z": 1.35,
+     "r": 0.17,
+     "h": 0.62,
+     "pot": [
+      0.93,
+      0.91,
+      0.86
+     ],
+     "kind": "tall"
+    }
+   ],
+   "decor": [
+    {
+     "type": "wall_tiles",
+     "wall": "north",
+     "h": 1.2,
+     "tall": [
+      0.0,
+      1.85,
+      2.0
+     ]
+    },
+    {
+     "type": "wall_tiles",
+     "wall": "west",
+     "h": 1.2,
+     "tall": [
+      0.0,
+      0.75,
+      2.0
+     ]
+    },
+    {
+     "type": "frosted_pane",
+     "wall": "north",
+     "pos": 1.0
+    },
+    {
+     "type": "roll_holder",
+     "wall": "north",
+     "pos": 3.25,
+     "y": 0.68
+    },
+    {
+     "type": "towel_rail",
+     "wall": "north",
+     "pos": 3.7,
+     "y": 0.3,
+     "w": 0.5,
+     "h": 1.0
+    },
+    {
+     "type": "bath_shelf",
+     "wall": "north",
+     "pos": 2.85,
+     "y": 1.42,
+     "w": 0.62
+    },
+    {
+     "type": "botanical",
+     "wall": "north",
+     "pos": 2.85,
+     "y": 1.95,
+     "w": 0.36,
+     "h": 0.46
+    },
+    {
+     "type": "bath_shelf",
+     "wall": "west",
+     "pos": 1.45,
+     "y": 1.5,
+     "w": 0.5,
+     "variant": 2
+    },
+    {
+     "type": "hooks",
+     "wall": "west",
+     "pos": 3.5,
+     "y": 1.62
+    },
+    {
+     "type": "window_caster",
+     "wall": "east",
+     "pos": 2.3
+    }
+   ],
+   "dock": {
+    "x": 4.3,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 4.3,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      -0.8,
+      -0.52,
+      -0.22
+     ],
+     "color": [
+      1.0,
+      0.93,
+      0.82
+     ],
+     "strength": 8.0
+    },
+    "sky": {
+     "color": [
+      0.58,
+      0.74,
+      1.0
+     ],
+     "strength": 2.0
+    },
+    "lamps": [],
+    "outside": [
+     1.75,
+     1.82,
+     1.9
+    ],
+    "bg": [
+     "#e4ece8",
+     "#a9bcb6"
+    ],
+    "exposure": 0.58,
+    "gameExposure": 0.9,
+    "rig": {
+     "key": [
+      1.0,
+      0.95,
+      0.88
+     ],
+     "hemiSky": [
+      0.82,
+      0.9,
+      1.0
+     ],
+     "hemiGround": [
+      0.68,
+      0.68,
+      0.64
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 6,
+     "fur": 8
+    }
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    90,
+    130,
+    190
+   ]
+  },
+  {
+   "id": "garage",
+   "name": "The Garage",
+   "mood": "Dusk, strip lights",
+   "intro": "The grand finale: leaves keep sneaking under the door, someone spilled oil, and the RC car has no brakes.",
+   "size": [
+    7.0,
+    5.5
+   ],
+   "wallHeight": 2.8,
+   "palette": {
+    "wall": [
+     0.66,
+     0.63,
+     0.58
+    ],
+    "band": [
+     0.16,
+     0.21,
+     0.26
+    ],
+    "trim": [
+     0.1,
+     0.13,
+     0.16
+    ],
+    "floor": "concrete",
+    "base": [
+     0.13,
+     0.13,
+     0.14
+    ]
+   },
+   "windows": [
+    {
+     "wall": "west",
+     "pos": 3.43,
+     "w": 0.95,
+     "sill": 1.22,
+     "h": 0.8
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "south",
+     "pos": 3.5,
+     "w": 3.0,
+     "sill": 0.6,
+     "h": 1.8
+    },
+    {
+     "wall": "east",
+     "pos": 2.75,
+     "w": 1.6,
+     "sill": 0.8,
+     "h": 1.4
+    }
+   ],
+   "doors": [],
+   "rugs": [],
+   "furniture": [
+    {
+     "type": "cupboard",
+     "x": 0.2,
+     "z": 0.45,
+     "rot": 90,
+     "w": 0.9,
+     "d": 0.4,
+     "h": 1.9,
+     "color": [
+      0.62,
+      0.43,
+      0.12
+     ]
+    },
+    {
+     "type": "workbench",
+     "x": 1.5,
+     "z": 0.3,
+     "rot": 0,
+     "w": 2.2,
+     "d": 0.6,
+     "h": 0.92,
+     "color": [
+      0.1,
+      0.22,
+      0.2
+     ],
+     "top": [
+      0.6,
+      0.4,
+      0.22
+     ]
+    },
+    {
+     "type": "shelving",
+     "x": 0.2,
+     "z": 1.325,
+     "rot": 90,
+     "w": 0.85,
+     "d": 0.4,
+     "h": 2.05,
+     "color": [
+      0.2,
+      0.24,
+      0.28
+     ],
+     "seed": 3
+    },
+    {
+     "type": "shelving",
+     "x": 0.2,
+     "z": 2.175,
+     "rot": 90,
+     "w": 0.85,
+     "d": 0.4,
+     "h": 2.05,
+     "color": [
+      0.2,
+      0.24,
+      0.28
+     ],
+     "seed": 8
+    },
+    {
+     "type": "bicycle",
+     "x": 0.19,
+     "z": 3.43,
+     "rot": 90,
+     "color": [
+      0.75,
+      0.22,
+      0.17
+     ]
+    },
+    {
+     "type": "lawnmower",
+     "x": 0.36,
+     "z": 4.915,
+     "rot": 0,
+     "color": [
+      0.2,
+      0.42,
+      0.16
+     ]
+    },
+    {
+     "type": "roller_door",
+     "x": 5.3,
+     "z": 0.0,
+     "rot": 0,
+     "w": 2.6,
+     "h": 2.25,
+     "color": [
+      0.33,
+      0.45,
+      0.43
+     ],
+     "leak": 12
+    },
+    {
+     "type": "old_vacuum",
+     "x": 6.8,
+     "z": 0.21,
+     "rot": 0,
+     "color": [
+      0.2,
+      0.45,
+      0.55
+     ]
+    },
+    {
+     "type": "coolbox",
+     "x": 3.75,
+     "z": 5.29,
+     "rot": 0,
+     "w": 0.6,
+     "d": 0.38,
+     "h": 0.4,
+     "color": [
+      0.12,
+      0.35,
+      0.65
+     ]
+    },
+    {
+     "type": "pallet",
+     "x": 2.9,
+     "z": 5.205,
+     "rot": 0,
+     "w": 1.0,
+     "d": 0.55
+    },
+    {
+     "type": "tyres",
+     "x": 6.69,
+     "z": 2.2,
+     "r": 0.29,
+     "n": 2,
+     "wall": "east"
+    }
+   ],
+   "decor": [
+    {
+     "type": "pegboard",
+     "wall": "north",
+     "pos": 1.5,
+     "y": 1.06,
+     "w": 2.0,
+     "h": 0.82
+    },
+    {
+     "type": "barn_lamp",
+     "wall": "north",
+     "pos": 1.5,
+     "y": 2.2,
+     "reach": 0.42,
+     "drop": 0.3,
+     "power": 90
+    },
+    {
+     "type": "pip_sign",
+     "wall": "north",
+     "pos": 3.25,
+     "y": 0.62
+    },
+    {
+     "type": "fusebox",
+     "wall": "north",
+     "pos": 3.55,
+     "y": 1.6
+    },
+    {
+     "type": "extinguisher",
+     "wall": "north",
+     "pos": 3.8,
+     "y": 0.42
+    },
+    {
+     "type": "dusk_view",
+     "wall": "west"
+    },
+    {
+     "type": "strip_light",
+     "wall": "ceiling",
+     "x": 2.2,
+     "z": 2.5,
+     "len": 1.5,
+     "axis": "z",
+     "power": 55,
+     "spread": 180,
+     "color": [
+      0.78,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "type": "strip_light",
+     "wall": "ceiling",
+     "x": 4.9,
+     "z": 2.5,
+     "len": 1.5,
+     "axis": "z",
+     "power": 55,
+     "spread": 180,
+     "color": [
+      0.78,
+      0.9,
+      1.0
+     ]
+    },
+    {
+     "type": "festoon",
+     "wall": "north",
+     "x0": 0.15,
+     "x1": 3.85,
+     "y": 2.55,
+     "sag": 0.14,
+     "swags": 3,
+     "per": 6,
+     "glow": 1.5
+    }
+   ],
+   "dock": {
+    "x": 3.25,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 3.25,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.85,
+      -0.45,
+      0.1
+     ],
+     "color": [
+      1.0,
+      0.28,
+      0.07
+     ],
+     "strength": 7
+    },
+    "sky": {
+     "color": [
+      0.1,
+      0.14,
+      0.4
+     ],
+     "strength": 1.6
+    },
+    "lamps": [],
+    "outside": [
+     0.42,
+     0.34,
+     0.55
+    ],
+    "bg": [
+     "#3b4370",
+     "#1e1d33"
+    ],
+    "exposure": 0.2,
+    "gameExposure": 0.85,
+    "rig": {
+     "key": [
+      1.0,
+      0.84,
+      0.68
+     ],
+     "hemiSky": [
+      0.72,
+      0.82,
+      1.0
+     ],
+     "hemiGround": [
+      0.42,
+      0.42,
+      0.44
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "leaf": 8,
+     "dustbunny": 6
+    },
+    "door": {
+     "x": 5.3,
+     "z": 0.0
+    }
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    110,
+    150,
+    210
+   ]
+  },
+  {
+   "id": "kidsroom",
+   "name": "The Kids' Room",
+   "mood": "Golden afternoon",
+   "intro": "Playtime left crumbs everywhere. Tidy up, then hit the jump ramp!",
+   "size": [
+    6.0,
+    5.0
+   ],
+   "wallHeight": 2.6,
+   "palette": {
+    "wall": [
+     0.44,
+     0.65,
+     0.92
+    ],
+    "trim": [
+     0.95,
+     0.94,
+     0.9
+    ],
+    "floor": "oak",
+    "base": [
+     0.2,
+     0.17,
+     0.15
+    ]
+   },
+   "windows": [
+    {
+     "wall": "west",
+     "pos": 3.2,
+     "w": 1.15,
+     "sill": 0.75,
+     "h": 1.35
+    },
+    {
+     "wall": "north",
+     "pos": 4.5,
+     "w": 1.0,
+     "sill": 1.02,
+     "h": 1.12
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "east",
+     "pos": 2.5,
+     "w": 1.6,
+     "sill": 0.8,
+     "h": 1.4
+    }
+   ],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 3.2,
+     "z": 3.2,
+     "w": 2.5,
+     "d": 2.5,
+     "shape": "round",
+     "color": [
+      0.86,
+      0.79,
+      0.66
+     ],
+     "accent": [
+      0.72,
+      0.3,
+      0.22
+     ],
+     "pattern": "playmat"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "kidbed",
+     "x": 0.55,
+     "z": 1.35,
+     "rot": 90,
+     "w": 2.0,
+     "d": 0.96,
+     "frame": [
+      0.9,
+      0.88,
+      0.84
+     ]
+    },
+    {
+     "type": "teepee",
+     "x": 0.57,
+     "z": 4.43,
+     "r": 0.5,
+     "h": 1.25,
+     "mat": 1.08,
+     "door": 22
+    },
+    {
+     "type": "cubeshelf",
+     "x": 2.08,
+     "z": 0.19,
+     "rot": 0,
+     "w": 1.0,
+     "d": 0.36,
+     "h": 0.74,
+     "color": [
+      0.92,
+      0.91,
+      0.87
+     ]
+    },
+    {
+     "type": "kiddesk",
+     "x": 4.5,
+     "z": 0.26,
+     "rot": 0,
+     "w": 1.0,
+     "d": 0.5,
+     "h": 0.6,
+     "color": [
+      0.92,
+      0.91,
+      0.87
+     ],
+     "top": [
+      0.62,
+      0.45,
+      0.28
+     ]
+    },
+    {
+     "type": "beanbag",
+     "x": 5.55,
+     "z": 4.55,
+     "r": 0.42,
+     "h": 0.45,
+     "color": [
+      0.3,
+      0.45,
+      0.66
+     ]
+    },
+    {
+     "type": "toybasket",
+     "x": 5.75,
+     "z": 0.25,
+     "r": 0.22,
+     "h": 0.3
+    }
+   ],
+   "decor": [
+    {
+     "type": "bunting",
+     "wall": "north",
+     "from": 0.05,
+     "to": 3.75,
+     "y": 2.4,
+     "sag": 0.16,
+     "swags": 2
+    },
+    {
+     "type": "bunting",
+     "wall": "west",
+     "from": 0.05,
+     "to": 4.95,
+     "y": 2.42,
+     "sag": 0.13,
+     "swags": 3,
+     "offset": 3
+    },
+    {
+     "type": "cloud",
+     "wall": "west",
+     "pos": 0.75,
+     "y": 1.62,
+     "s": 1.0
+    },
+    {
+     "type": "cloud",
+     "wall": "west",
+     "pos": 1.75,
+     "y": 1.3,
+     "s": 0.75
+    },
+    {
+     "type": "stars",
+     "wall": "west",
+     "items": [
+      [
+       1.25,
+       1.95,
+       0.06,
+       8
+      ],
+      [
+       0.35,
+       1.25,
+       0.045,
+       -12
+      ],
+      [
+       2.15,
+       1.75,
+       0.05,
+       20
+      ],
+      [
+       1.3,
+       1.08,
+       0.035,
+       0
+      ],
+      [
+       4.35,
+       1.8,
+       0.055,
+       -6
+      ],
+      [
+       4.75,
+       1.55,
+       0.04,
+       14
+      ],
+      [
+       3.95,
+       2.0,
+       0.035,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "rainbow",
+     "wall": "north",
+     "pos": 2.08,
+     "y": 1.22,
+     "r": 0.3
+    },
+    {
+     "type": "cloud",
+     "wall": "north",
+     "pos": 1.86,
+     "y": 1.18,
+     "s": 0.42
+    },
+    {
+     "type": "cloud",
+     "wall": "north",
+     "pos": 2.32,
+     "y": 1.18,
+     "s": 0.42
+    },
+    {
+     "type": "stars",
+     "wall": "north",
+     "items": [
+      [
+       3.3,
+       1.35,
+       0.06,
+       0
+      ],
+      [
+       3.05,
+       1.6,
+       0.035,
+       15
+      ],
+      [
+       3.52,
+       1.72,
+       0.04,
+       -10
+      ],
+      [
+       5.55,
+       1.5,
+       0.05,
+       5
+      ]
+     ]
+    },
+    {
+     "type": "frame",
+     "wall": "north",
+     "pos": 0.55,
+     "y": 1.55,
+     "w": 0.46,
+     "h": 0.58,
+     "colors": [
+      [
+       0.85,
+       0.55,
+       0.35
+      ],
+      [
+       0.95,
+       0.9,
+       0.8
+      ],
+      [
+       0.42,
+       0.6,
+       0.78
+      ]
+     ]
+    },
+    {
+     "type": "curtains",
+     "wall": "west",
+     "pos": 3.2,
+     "w": 1.15,
+     "top": 2.26,
+     "bottom": 0.66,
+     "color": [
+      0.93,
+      0.8,
+      0.55
+     ]
+    }
+   ],
+   "dock": {
+    "x": 3.3,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 3.3,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.9,
+      -0.34,
+      -0.14
+     ],
+     "color": [
+      1.0,
+      0.52,
+      0.22
+     ],
+     "strength": 18.0
+    },
+    "sky": {
+     "color": [
+      0.55,
+      0.65,
+      0.95
+     ],
+     "strength": 0.4
+    },
+    "lamps": [],
+    "outside": [
+     1.95,
+     1.62,
+     1.12
+    ],
+    "bg": [
+     "#f3e3cc",
+     "#cfae8f"
+    ],
+    "exposure": 1.15,
+    "gameExposure": 0.9,
+    "rig": {
+     "key": [
+      1.0,
+      0.76,
+      0.52
+     ],
+     "hemiSky": [
+      0.78,
+      0.84,
+      1.0
+     ],
+     "hemiGround": [
+      0.68,
+      0.52,
+      0.38
+     ]
+    },
+    "fill": [
+     {
+      "x": 3.0,
+      "z": 2.6,
+      "size": 3.0,
+      "power": 18,
+      "color": [
+       1.0,
+       0.68,
+       0.42
+      ]
+     }
+    ]
+   },
+   "mess": {
+    "debris": {
+     "crumb": 8,
+     "dustbunny": 6
+    }
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    100,
+    140,
+    200
+   ]
+  },
+  {
+   "id": "laundry",
+   "name": "The Laundry Room",
+   "mood": "Late night",
+   "intro": "Midnight in the laundry. The washing machine has started wandering off mid-spin, and fluff is everywhere.",
+   "size": [
+    4.6,
+    4.0
+   ],
+   "wallHeight": 2.5,
+   "palette": {
+    "wall": [
+     0.78,
+     0.68,
+     0.5
+    ],
+    "trim": [
+     0.9,
+     0.87,
+     0.8
+    ],
+    "floor": "vinyl",
+    "base": [
+     0.12,
+     0.1,
+     0.09
+    ]
+   },
+   "windows": [
+    {
+     "wall": "west",
+     "pos": 2.75,
+     "w": 0.7,
+     "sill": 1.2,
+     "h": 0.8
+    }
+   ],
+   "blockerWindows": [],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 1.05,
+     "z": 3.3,
+     "w": 1.25,
+     "d": 0.8,
+     "shape": "round",
+     "color": [
+      0.17,
+      0.36,
+      0.36
+     ],
+     "accent": [
+      0.86,
+      0.62,
+      0.22
+     ],
+     "pattern": "braided",
+     "colors": [
+      [
+       0.17,
+       0.36,
+       0.36
+      ],
+      [
+       0.86,
+       0.62,
+       0.22
+      ],
+      [
+       0.86,
+       0.8,
+       0.68
+      ],
+      [
+       0.7,
+       0.32,
+       0.22
+      ],
+      [
+       0.17,
+       0.36,
+       0.36
+      ],
+      [
+       0.86,
+       0.8,
+       0.68
+      ]
+     ]
+    }
+   ],
+   "furniture": [
+    {
+     "type": "dryer",
+     "x": 1.2,
+     "z": 0.32,
+     "rot": 0,
+     "w": 0.6,
+     "d": 0.6,
+     "h": 0.85
+    },
+    {
+     "type": "laundry_cart",
+     "x": 1.675,
+     "z": 0.27,
+     "rot": 0,
+     "w": 0.3,
+     "d": 0.5,
+     "h": 0.8
+    },
+    {
+     "type": "utility_sink",
+     "x": 2.2,
+     "z": 0.285,
+     "rot": 0,
+     "w": 0.7,
+     "d": 0.55,
+     "h": 0.9
+    },
+    {
+     "type": "tall_cupboard",
+     "x": 2.86,
+     "z": 0.235,
+     "rot": 0,
+     "w": 0.58,
+     "d": 0.45,
+     "h": 1.95
+    },
+    {
+     "type": "laundry_basket",
+     "x": 3.75,
+     "z": 3.1,
+     "rot": 0,
+     "w": 0.6,
+     "d": 0.42,
+     "h": 0.3
+    },
+    {
+     "type": "step_stool",
+     "x": 4.42,
+     "z": 1.6,
+     "rot": 270,
+     "w": 0.34,
+     "d": 0.3,
+     "h": 0.42
+    }
+   ],
+   "decor": [
+    {
+     "type": "panelling",
+     "wall": "north",
+     "h": 1.1
+    },
+    {
+     "type": "panelling",
+     "wall": "west",
+     "h": 1.1
+    },
+    {
+     "type": "wm_hookup",
+     "wall": "north",
+     "pos": 0.5,
+     "y": 0.78
+    },
+    {
+     "type": "laundry_shelves",
+     "wall": "north",
+     "a0": 0.95,
+     "a1": 2.55,
+     "ys": [
+      1.32,
+      1.66
+     ],
+     "power": 25
+    },
+    {
+     "type": "airer",
+     "wall": "west",
+     "pos": 1.45,
+     "y": 1.74,
+     "w": 1.0
+    },
+    {
+     "type": "ironing_board",
+     "wall": "west",
+     "pos": 3.45
+    },
+    {
+     "type": "wall_clock",
+     "wall": "north",
+     "pos": 3.55,
+     "y": 1.7,
+     "r": 0.15
+    },
+    {
+     "type": "pendant",
+     "wall": "ceiling",
+     "x": 2.9,
+     "z": 2.1,
+     "y": 1.8,
+     "power": 75
+    }
+   ],
+   "dock": {
+    "x": 4.05,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 4.05,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.75,
+      -0.6,
+      0.05
+     ],
+     "color": [
+      0.5,
+      0.62,
+      1.0
+     ],
+     "strength": 1.6
+    },
+    "sky": {
+     "color": [
+      0.06,
+      0.09,
+      0.2
+     ],
+     "strength": 0.5
+    },
+    "lamps": [],
+    "outside": [
+     0.04,
+     0.06,
+     0.16
+    ],
+    "bg": [
+     "#252b38",
+     "#11141b"
+    ],
+    "exposure": -0.4,
+    "gameExposure": 0.75,
+    "rig": {
+     "key": [
+      1.0,
+      0.72,
+      0.46
+     ],
+     "hemiSky": [
+      0.52,
+      0.6,
+      0.86
+     ],
+     "hemiGround": [
+      0.52,
+      0.38,
+      0.26
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 6,
+     "fur": 10
+    }
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    90,
+    130,
+    190
+   ]
+  },
+  {
+   "id": "office",
+   "name": "The Study",
+   "mood": "Grey afternoon",
+   "intro": "A grey afternoon in the study. The printer is acting up again, so mind the flying paper.",
+   "size": [
+    5.6,
+    4.6
+   ],
+   "wallHeight": 2.7,
+   "palette": {
+    "wall": [
+     0.76,
+     0.73,
+     0.67
+    ],
+    "trim": [
+     0.93,
+     0.91,
+     0.86
+    ],
+    "floor": "herringbone",
+    "base": [
+     0.16,
+     0.13,
+     0.11
+    ]
+   },
+   "windows": [
+    {
+     "wall": "north",
+     "pos": 0.9,
+     "w": 1.2,
+     "sill": 0.85,
+     "h": 1.4
+    }
+   ],
+   "blockerWindows": [
+    {
+     "wall": "south",
+     "pos": 2.8,
+     "w": 2.4,
+     "sill": 0.8,
+     "h": 1.5
+    },
+    {
+     "wall": "east",
+     "pos": 2.3,
+     "w": 1.8,
+     "sill": 0.8,
+     "h": 1.5
+    }
+   ],
+   "doors": [],
+   "rugs": [
+    {
+     "x": 2.5,
+     "z": 2.55,
+     "w": 2.6,
+     "d": 1.8,
+     "shape": "rect",
+     "color": [
+      0.3,
+      0.065,
+      0.045
+     ],
+     "accent": [
+      0.05,
+      0.07,
+      0.15
+     ],
+     "pattern": "persian"
+    }
+   ],
+   "furniture": [
+    {
+     "type": "studyshelf",
+     "x": 0.19,
+     "z": 1.05,
+     "rot": 90,
+     "w": 0.9,
+     "d": 0.36,
+     "h": 2.15,
+     "color": [
+      0.3,
+      0.19,
+      0.11
+     ]
+    },
+    {
+     "type": "studyshelf",
+     "x": 0.19,
+     "z": 1.95,
+     "rot": 90,
+     "w": 0.9,
+     "d": 0.36,
+     "h": 2.15,
+     "color": [
+      0.3,
+      0.19,
+      0.11
+     ]
+    },
+    {
+     "type": "bigdesk",
+     "x": 2.5,
+     "z": 0.345,
+     "rot": 0,
+     "w": 1.6,
+     "d": 0.7,
+     "h": 0.75,
+     "color": [
+      0.22,
+      0.13,
+      0.07
+     ]
+    },
+    {
+     "type": "printer",
+     "x": 4.2,
+     "z": 0.235,
+     "rot": 0,
+     "w": 0.6,
+     "d": 0.45,
+     "h": 0.6,
+     "color": [
+      0.22,
+      0.13,
+      0.07
+     ]
+    },
+    {
+     "type": "armchair",
+     "x": 0.45,
+     "z": 4.15,
+     "rot": 90,
+     "color": [
+      0.27,
+      0.085,
+      0.04
+     ]
+    },
+    {
+     "type": "floor_lamp",
+     "x": 0.25,
+     "z": 3.5,
+     "h": 1.6,
+     "on": true,
+     "shade": [
+      0.95,
+      0.87,
+      0.7
+     ]
+    },
+    {
+     "type": "readtable",
+     "x": 1.12,
+     "z": 4.33,
+     "r": 0.22,
+     "h": 0.5,
+     "color": [
+      0.22,
+      0.13,
+      0.07
+     ]
+    },
+    {
+     "type": "plant",
+     "x": 0.3,
+     "z": 0.3,
+     "r": 0.22,
+     "h": 1.2,
+     "pot": [
+      0.62,
+      0.33,
+      0.2
+     ]
+    }
+   ],
+   "decor": [
+    {
+     "type": "accentwall",
+     "wall": "west",
+     "color": [
+      0.06,
+      0.15,
+      0.11
+     ],
+     "panels": true
+    },
+    {
+     "type": "painting",
+     "wall": "west",
+     "pos": 4.1,
+     "y": 1.75,
+     "w": 0.66,
+     "h": 0.5
+    },
+    {
+     "type": "blind",
+     "wall": "north",
+     "pos": 0.9,
+     "w": 1.2,
+     "top": 2.25,
+     "drop": 0.42,
+     "color": [
+      0.86,
+      0.82,
+      0.74
+     ]
+    },
+    {
+     "type": "shelf",
+     "wall": "north",
+     "pos": 2.5,
+     "y": 1.5,
+     "w": 1.0
+    },
+    {
+     "type": "pinboard",
+     "wall": "north",
+     "pos": 3.62,
+     "y": 1.45,
+     "w": 0.5,
+     "h": 0.62
+    },
+    {
+     "type": "wallclock",
+     "wall": "north",
+     "pos": 4.2,
+     "y": 1.62,
+     "r": 0.17
+    }
+   ],
+   "dock": {
+    "x": 5.2,
+    "z": 0.09,
+    "rot": 0
+   },
+   "start": {
+    "x": 5.2,
+    "z": 0.62,
+    "rot": 0
+   },
+   "lighting": {
+    "sun": {
+     "dir": [
+      0.3,
+      -0.85,
+      0.42
+     ],
+     "color": [
+      0.86,
+      0.9,
+      1.0
+     ],
+     "strength": 0.12
+    },
+    "sky": {
+     "color": [
+      0.6,
+      0.69,
+      0.86
+     ],
+     "strength": 2.2
+    },
+    "lamps": [],
+    "outside": [
+     1.42,
+     1.47,
+     1.52
+    ],
+    "bg": [
+     "#d6dadc",
+     "#8e979d"
+    ],
+    "exposure": -0.35,
+    "gameExposure": 0.92,
+    "rig": {
+     "key": [
+      0.9,
+      0.93,
+      1.0
+     ],
+     "hemiSky": [
+      0.8,
+      0.86,
+      0.95
+     ],
+     "hemiGround": [
+      0.58,
+      0.48,
+      0.38
+     ]
+    }
+   },
+   "mess": {
+    "debris": {
+     "dustbunny": 8,
+     "crumb": 6
+    }
+   },
+   "battery": {
+    "drain": 0.5,
+    "turbo": 1.6
+   },
+   "par": [
+    100,
+    140,
+    200
+   ]
+  }
+ ]
+}
